@@ -33,25 +33,24 @@ Userクラスを定義しコンストラクタ（初期化処理）を作成し�
 
 ```bash
 git clone git@github.com:gomashio-no-omusubi/php-oop-practice.git
-
 ```
 
-### 2. 作成したディレクトリに移動
+### 2. クローンしたディレクトリに移動
 
 ```bash
 cd php-oop-practice
 ```
 
-### 3. DockerDesktopアプリを立ち上げコンテナのビルドと起動
+### 3. 以下のコマンドを実行し、PHPの組み込みサーバーを起動
 
 ```bash
-docker-compose up -d --build
+php -S localhost:8000
 ```
-
-_※ コンテナが完全に起動するまで、スペックにより数十秒〜数分かかる場合があります。_
 
 ### 4. ブラウザでの表示
 
-Docker環境（コンテナ）を起動した状態で、以下のURLにアクセスしてください。
+以下のURLにアクセスして動作を確認します。
 
-http://localhost:8000/php-oop-practice/user.php
+http://localhost:8000/user.php
+
+_※確認終了後は、ターミナルで `Ctrl + C` を押してサーバーを停止してください。_
